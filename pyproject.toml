@@ -1,0 +1,4 @@
+[project]
+name = "zuxav"
+version = "0.1.0"
+description = "zuxav: compact http utility for cors check (python)"
